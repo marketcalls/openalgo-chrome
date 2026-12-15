@@ -125,6 +125,12 @@ No build step and no dependencies: the extension is plain JavaScript.
 - Chrome 116 or later (or another Chromium-based browser)
 - OpenAlgo server with an API key
 
+## Openflare Technologies Ecosystem
+
+This project is part of the **Openflare Technologies Ecosystem**, created by **Rajandran R** and developed and maintained by **Openflare Technologies**.
+
+Website: [openflare.in](https://openflare.in)
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
